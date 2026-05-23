@@ -1,0 +1,5 @@
+# Treat ALL files as binary — prevents CRLF line-ending conversion
+# on any platform.  Critical for update repos that ship compiled
+# binaries (.exe, .dll, .pyd, .zip) whose SHA-256 hashes must match
+# the manifest.json exactly.
+* -text
